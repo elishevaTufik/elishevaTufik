@@ -1,47 +1,42 @@
-# Hi, I'm Elisheva 🤗
+# Hi, I'm Elisheva 👋
 
-🎓 Software Developer | 💡 Passionate about AI, Innovation & Smart Design | 🎨 I love building meaningful tech with a creative edge – where logic meets imagination.
-
+⚙️ **Automation Engineer & Python Developer** | 🤖 **AI & Deep Learning Enthusiast** | 💡 **Building reliable, scalable tech with a creative edge**
 ---
 
-## About Me
+### 👩‍💻 About Me
+I'm a software and automation engineer who loves diving deep into complex systems, optimizing workflows, and turning ideas into clean, reliable code. 
+Currently, I work on end-to-end automation for a macOS cybersecurity product at **Proofpoint**, combining strong Python engineering with a background in Deep Learning and full-stack development.
 
-I'm a creative and dedicated **software developer** with strong technical abilities and a deep love for **problem-solving**.  
-I thrive under pressure, pick up new skills quickly, and enjoy working on impactful projects.
-
-✔ Strong background in **AI, Deep Learning & Machine Learning**  
-✔ Experience in **Full-Stack Development** (JS,.NET, React, Node.js)  
-✔ Passion for building **scalable, user-focused solutions**  
-✔ Quick learner, team player, and mentor at heart  
+- 🚀 **Automation & Infrastructure:** Designing and scaling Python test frameworks, CI/CD pipelines, and system-level macOS automations.
+- 🧠 **AI & Machine Learning:** Hands-on experience building and training Deep Learning models for medical signal analysis.
+- 🤝 **Collaborative & Curious:** Fast self-learner, analytical problem-solver, and experienced programming mentor.
 
 ---
+### 💼 Highlighted Experience
 
-## 🏥 AI Model Development | ARC Center, Sheba
+#### 🛡️ Automation Engineer | Proofpoint *(2025 – Present)*
+Developing and scaling an end-to-end automation framework in **Python** for a macOS cybersecurity product.
+- Architected core infrastructure improvements to accelerate execution speed and simplify maintenance.
+- Built system-level simulations using **AppleScript** and managed daily **Nightly CI/CD pipelines** in **Azure DevOps**.
 
-**Pacemaker Detection from ECG using Deep Learning**
-
-During my time at the **Cardiology AI Lab at Sheba – Tel Hashomer Medical Center (2024–2025)**, I developed a deep learning model in Python to **detect pacemakers from ECG signals**.
-
-### 📊 Key Results
-The model achieved:
-- **86% accuracy** on the PhysioNet dataset  
-- **73% accuracy** on Sheba’s dataset  
+#### 🏥 AI Model Development | ARC Center, Sheba Medical Center *(2024 – 2025)*
+**Pacemaker Detection from ECG Signals using Deep Learning**
+During my work at the Cardiology AI Lab at Sheba – Tel Hashomer, I developed a Python Deep Learning model to classify and detect pacemakers from ECG signals.
+- 📊 **Key Results:** Achieved **86% accuracy** on the PhysioNet dataset and **73% accuracy** on Sheba’s clinical dataset.
+- 🏆 **Recognition:** Selected and presented by me at the **72nd Annual Conference of the Israel Heart Society** (May 2025).
+- 👉 [>> View project](https://github.com/elishevaTufik/DL_Pacemakers_ECG)  
+<img src="https://github.com/user-attachments/assets/7ab22c03-15cb-4fbc-a154-96a330c35671" width="500" />
 
 ### 🏆 I presented this project at the 72nd Annual Conference of the Israel Heart Society in May 2025.
 
-[>> View project](https://github.com/elishevaTufik/DL_Pacemakers_ECG)  
-<img src="https://github.com/user-attachments/assets/7ab22c03-15cb-4fbc-a154-96a330c35671" width="500" />
-
 ---
+### 🧰 Tech Stack
 
-## 🧰 Skills
-
-**Languages:** Python, JavaScript, C#, Java, SQL  
-**Frameworks:** .NET Core, React, Node.js, ASP.NET MVC  
-**AI & Data:** TensorFlow, PyTorch, Scikit-learn, Pandas, NumPy, Imbalanced-learn  
-**Databases:** SQL Server, MongoDB, MySQL  
-**Other:** OOP, Design Patterns, ADO.NET, Cloud Computing (AWS)
-
+- **Automation & DevOps:** Python, Pytest, AppleScript, Azure DevOps, CI/CD, Bitbucket, macOS
+- **AI & Data Science:** PyTorch, TensorFlow, Scikit-learn, Imbalanced-learn, Pandas, NumPy
+- **Languages:** Python, C#, Java, C++, C, SQL, JavaScript
+- **Web & Databases:** .NET Core, React, Node.js, ASP.NET, HTML5, CSS, SQL Server, MongoDB, MySQL
+- **Other:** OOP, Design Patterns, ADO.NET, Cloud Computing (AWS)
 ---
 
 ## 📫 Let’s Connect
